@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PEKMA Agency - Izrada Web Sajtova</title>
+
+<meta name="description" content="PEKMA Agency izrađuje profesionalne web sajtove za firme i biznise po ceni 30-50€.">
+<meta name="author" content="PEKMA Agency">
+
+<meta name="google-site-verification" content="hIb4QOLAl7aSSQEL14KVUsJm7tuit4Cn0WmKIzAX3rU">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    animation:pageFade 0.8s ease-in;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,0.9);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    z-index:1000;
+
+    animation:slideDown 0.6s ease;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+}
+
+.logo span{
+    background:#ffd54a;
+    color:#000;
+    padding:5px 10px;
+    border-radius:8px;
+}
+
+nav a{
+    color:white;
+    margin-left:18px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd54a;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:55px;
+    animation:fadeUp 0.8s ease;
+}
+
+.hero h1 span{
+    color:#ffd54a;
+}
+
+.hero p{
+    margin-top:15px;
+    color:#ccc;
+    font-size:18px;
+    animation:fadeUp 1s ease;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#ffd54a;
+    color:#000;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+
+    animation:fadeUp 1.2s ease;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:white;
+}
+
+/* SECTIONS */
+section{
+    padding:90px 8%;
+    text-align:center;
+
+    opacity:0;
+    transform:translateY(20px);
+    animation:sectionIn 0.8s forwards;
+}
+
+section:nth-of-type(1){animation-delay:0.1s;}
+section:nth-of-type(2){animation-delay:0.2s;}
+section:nth-of-type(3){animation-delay:0.3s;}
+section:nth-of-type(4){animation-delay:0.4s;}
+section:nth-of-type(5){animation-delay:0.5s;}
+
+.title{
+    font-size:38px;
+    color:#ffd54a;
+    margin-bottom:40px;
+}
+
+/* CARDS */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:25px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#222;
+}
+
+.card h3{
+    color:#ffd54a;
+    margin-bottom:10px;
+}
+
+/* ABOUT */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* PRICE */
+.price{
+    border:2px solid #ffd54a;
+    padding:40px;
+    border-radius:20px;
+    display:inline-block;
+}
+
+.price h1{
+    color:#ffd54a;
+    font-size:50px;
+}
+
+/* FOOTER */
+footer{
+    padding:30px;
+    text-align:center;
+    border-top:1px solid #222;
+    color:#aaa;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .hero h1{font-size:38px;}
+    .about{grid-template-columns:1fr;}
+    nav{display:none;}
+}
+
+/* ANIMATIONS */
+@keyframes pageFade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes slideDown{
+    from{transform:translateY(-20px); opacity:0;}
+    to{transform:translateY(0); opacity:1;}
+}
+
+@keyframes fadeUp{
+    from{transform:translateY(20px); opacity:0;}
+    to{transform:translateY(0); opacity:1;}
+}
+
+@keyframes sectionIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo"><span>PEKMA</span> Agency</div>
+    <nav>
+        <a href="#usluge">Usluge</a>
+        <a href="#onama">O Nama</a>
+        <a href="#cene">Cene</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div>
+        <h1>Profesionalni <span>Web Sajtovi</span></h1>
+        <p>Izrada modernih sajtova za firme po ceni 30-50€</p>
+        <a href="#kontakt" class="btn">Kontakt</a>
+    </div>
+</div>
+
+<section id="usluge">
+    <div class="title">Usluge</div>
+    <div class="grid">
+        <div class="card"><h3>Web Dizajn</h3><p>Moderni i brzi sajtovi.</p></div>
+        <div class="card"><h3>SEO</h3><p>Bolje rangiranje na Google.</p></div>
+        <div class="card"><h3>Brza Izrada</h3><p>Kvalitet i brzina.</p></div>
+    </div>
+</section>
+
+<section id="onama">
+    <div class="title">O Nama</div>
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c">
+        <p>
+            PEKMA Agency su osnovali Mihajlo Petrović i Mihail Mazalica.
+            Bavimo se izradom web sajtova.
+        </p>
+    </div>
+</section>
+
+<section id="cene">
+    <div class="title">Cene</div>
+    <div class="price">
+        <h2>Web Sajt</h2>
+        <h1>30€ - 50€</h1>
+        <p>SEO + dizajn + izrada</p>
+    </div>
+</section>
+
+<section id="kontakt">
+    <div class="title">Kontakt</div>
+    <p>pekmaagency@gmail.com</p>
+    <p>@pekmaagency</p>
+</section>
+
+<footer>
+    © 2026 PEKMA Agency
+</footer>
+
+</body>
+</html>
